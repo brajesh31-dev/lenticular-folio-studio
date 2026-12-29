@@ -1,0 +1,7 @@
+# Keyboard and accessibility
+
+Ordinary native labels, select, ranges and buttons provide all functions. Tab reaches draft pitch, active frame count, phase, view, Apply, Undo, Reset and the independent inspection slider. Arrow keys change integer ranges; Home/End reach limits. Changing frame count clamps the draft phase and updates its accessible range limit. Enter/Space activate native buttons. Touch is supported by the same controls. The status region reports draft, apply, same settings, undo and reset. Draft and applied receipt are independent so nonvisual users can distinguish an unapplied choice.
+
+The visual plate has a descriptive accessible label. Numerical alternatives include strip totals, visible columns, each frame assignment and exact selected interval number, range, width, source and masked/contributing state. The selected index does not depend on color or hover; the marker is supplemental. All frame artwork has alt text. Native focus indication, skip link, responsive single-column layout and reduced-motion stylesheet are provided. No animation, flashing, drag-only action or audio is needed.
+
+The hosted fixture covers four widths and both motion settings, native keyboard Home/End/Arrow, touch apply, actual SVG receipt/geometry, no overflow and phase screenshot difference. Prepared browser fixture and local model checks are not a formal WCAG conformance audit. Additional screen-reader speech and zoom checks require separate human review.
