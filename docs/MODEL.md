@@ -1,0 +1,11 @@
+# Exact digital partition
+
+WIDTH=480, HEIGHT=320; coordinate space is dimensionless. P is integer 4…24, F is integer2…3, phase Q integer0…F−1. Input numeric values must be finite; the model rounds and clamps them, and view must be composite or phase. The model iterates x from zero in increments of P while x<480, taking width w=min(P,480−x). For index i, the frame is i modulo F. Every range [x,x+w) is half-open; consecutive endpoints match, no overlap/gap, and last endpoint is480. Number of strips is ceil(480/P). The last may be truncated; width never exceeds pitch or reaches zero.
+
+The independent column oracle maps every integer x in [0,479] to floor(x/P) mod F without using the runtime strip loop. It tests every pitch, frame count, valid phase and view: 210 cases and100,800 column checks, counting exactly once for each logical column. It also checks the union of all disjoint phase masks equals the complete field for each pitch/frame count. Assignment counts are the number of strips for each frame; assignment columns sum their actual widths. The latter may differ even when strip counts agree because the final strip can be partial. Visible columns and visible strips count only those active in current view.
+
+The actual SVG nested viewBox starts at the same x as the strip position, width=w, height320. A full image at x0/y0/480/320 retains matching original image coordinates. Unselected intervals contain an explicit dark rectangle instead. The marker x is x+.5 and width w−1, an inset outline around the logical strip. It is not another sample or contribution.
+
+Changing pitch, frame count, phase or view updates draft until Apply. Model normalizes atomically. Unchanged apply and failed validation preserve current state/history. Undo stores prior immutable settings up to32. Inspection is independent from history, clamped only when new layout has fewer strips. Reset returns p8, f3, phase0, composite and inspector0.
+
+This digital model does not claim refraction, physical focal length, viewing angles, printing pitch, lenticular sheet calibration, eye perception, optical image reconstruction, physical materials or fabrication. All values are display coordinates, not measurements.
