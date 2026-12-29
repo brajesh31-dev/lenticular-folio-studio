@@ -11,7 +11,7 @@ An independently authored fictional graphic exhibition with a working digital ve
 - [Studio methods](site/studio.html): the two display views and limits.
 - [Privacy](site/privacy.html): no account, collection, uploaded imagery or storage.
 
-The intended source preview URL is https://brajesh31-dev.github.io/lenticular-folio-studio/. Prepared workflows do not establish deployment until the actual hosted checks succeed.
+The [live source preview](https://brajesh31-dev.github.io/lenticular-folio-studio/) was verified on 2026-12-29. GitHub Pages and CodeQL passed for the initial published source (see the recorded checks below).
 
 ## Start locally
 
@@ -60,7 +60,7 @@ Set pitch23, reduce to two frames and Apply. Phase clamps from2 to1. Twenty-one 
 
 ## Verification and original provenance
 
-An independent oracle tests every finite valid configuration: 21 pitches × five frame/phase combinations × two views =210 states. It iterates each of the 480 columns independently, checks exact membership, no overlaps/gaps, frame counts/columns, visible counts, phase union and final partial interval, and exact snapshots/bounds. Eight native suites pass locally. The prepared actual browser fixture checks real nested SVG dimensions and source coordinates, phase screenshot difference, native keyboard/touch, exact receipts, inspector clamps, Undo/Reset, no document overflow and local custom404. It is not a claim of actual hosted completion before the run succeeds.
+An independent oracle tests every finite valid configuration: 21 pitches × five frame/phase combinations × two views =210 states. It iterates each of the 480 columns independently, checks exact membership, no overlaps/gaps, frame counts/columns, visible counts, phase union and final partial interval, and exact snapshots/bounds. Eight native suites pass locally. The prepared actual browser fixture checks real nested SVG dimensions and source coordinates, phase screenshot difference, native keyboard/touch, exact receipts, inspector clamps, Undo/Reset, no document overflow and local custom404. The hosted browser gate and Pages deployment [passed](https://github.com/brajesh31-dev/lenticular-folio-studio/actions/runs/52440596043), as did [CodeQL](https://github.com/brajesh31-dev/lenticular-folio-studio/actions/runs/52440596053). An independent live interaction reproduced the phase mask, final 20-column viewport, Undo and Reset, including the actual native frame selector returning from two to three frames. All four GitHub security alert lists showed zero open findings at the check. See the verification record for scope and caveats.
 
 - [Formal model](docs/MODEL.md)
 - [Design and original assets](docs/DESIGN.md)
